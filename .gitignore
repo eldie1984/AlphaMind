@@ -1,0 +1,7 @@
+.env
+agents/__pycache__/
+db/__pycache__/
+utils/__pycache__/
+orchestrator/__pycache__/
+tools/__pycache__/
+cryptobros.db
